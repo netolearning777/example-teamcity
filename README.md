@@ -16,14 +16,13 @@
 3. Проверено отсутствие дублирования артефактов в локальном хранилище TeamCity до включения `artifactRules` (`No user-defined artifacts in this build`, `Total size: 0 B`).
 
 ### Этап 2. Миграция конфигурации сборки в репозиторий (Versioned Settings)
-1. В настройках проекта включена синхронизация **Versioned Settings** (`Synchronization enabled`, режим `PREFER_VCS`, формат `XML`).
+1. В настройках проекта включена синхронизация **Versioned Settings** (`Synchronization enabled`, формат `XML`).
 2. Конфигурация проекта и сборочных шагов сохранена в директорию `.teamcity/` в ветке `master`:
 
-### Этап 3. Работа с веткой `feature/add_reply` и автозапуск сборки
+### Этап 3. Работа с веткой `feature/add_reply`
 1. От ветки `master` создана отдельная ветка `feature/add_reply`.
 2. В класс `plaindoll.Welcomer` (`src/main/java/plaindoll/Welcomer.java`) добавлен новый метод, возвращающий реплику со словом `hunter`, а в `plaindoll.WelcomerTest` (`src/test/java/plaindoll/WelcomerTest.java`) — соответствующий юнит-тест.
-3. В конфигурацию сборки добавлен **VCS Trigger** (`branchFilter = +:*`), а для веток, отличных от `master`, настроена цель `mvn clean test` (без попытки публикации в `maven-releases`).
-4. Подтверждён автоматический запуск сборки при `git push` в ветку `feature/add_reply` и успешное прохождение всех юнит-тестов.
+3. Подтверждён автоматический запуск сборки при `git push` в ветку `feature/add_reply` и успешное прохождение всех юнит-тестов.
 
 ### Этап 4. Слияние изменений в `master` и публикация `.jar` в артефакты сборки
 1. Изменения из ветки `feature/add_reply` перенесены в `master` через `Merge`.
