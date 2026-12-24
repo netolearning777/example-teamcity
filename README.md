@@ -18,9 +18,6 @@
 ### Этап 2. Миграция конфигурации сборки в репозиторий (Versioned Settings)
 1. В настройках проекта включена синхронизация **Versioned Settings** (`Synchronization enabled`, режим `PREFER_VCS`, формат `XML`).
 2. Конфигурация проекта и сборочных шагов сохранена в директорию `.teamcity/` в ветке `master`:
-   * `.teamcity/project-config.xml` — основные параметры проекта и синхронизации;
-   * `.teamcity/vcsRoots/Git-example-teamcity.xml` — параметры подключения к Git и отслеживание всех веток (`+:refs/heads/*`);
-   * `.teamcity/buildTypes/ExampleTeamcity_Build.xml` — сборочные шаги, условия ветвления, триггеры и правила артефактов.
 
 ### Этап 3. Работа с веткой `feature/add_reply` и автозапуск сборки
 1. От ветки `master` создана отдельная ветка `feature/add_reply`.
