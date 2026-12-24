@@ -11,10 +11,9 @@
 ## 2. Выполненные этапы работы
 
 ### Этап 1. Сборка по ветке `master` и публикация в Nexus
-1. Настроена аутентификация в **VCS Root** (`Git-example-teamcity`) с использованием GitHub Personal Access Token (PAT) с правами `repo` для чтения и записи в репозиторий.
+1. Настроена аутентификация в **VCS Root** (`Git-example-teamcity`).
 2. Запущена сборка по ветке `master` с целью `mvn clean deploy`.
-3. Подтверждено успешное завершение сборки (`Success`) и загрузка собранного артефакта в репозиторий `maven-releases` в Sonatype Nexus.
-4. Проверено отсутствие дублирования артефактов в локальном хранилище TeamCity до включения `artifactRules` (`No user-defined artifacts in this build`, `Total size: 0 B`).
+3. Проверено отсутствие дублирования артефактов в локальном хранилище TeamCity до включения `artifactRules` (`No user-defined artifacts in this build`, `Total size: 0 B`).
 
 ### Этап 2. Миграция конфигурации сборки в репозиторий (Versioned Settings)
 1. В настройках проекта включена синхронизация **Versioned Settings** (`Synchronization enabled`, режим `PREFER_VCS`, формат `XML`).
