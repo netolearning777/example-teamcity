@@ -13,7 +13,6 @@
           <param name="localRepoScope" value="agent" />
           <param name="maven.path" value="%teamcity.tool.maven.DEFAULT%" />
           <param name="pomLocation" value="pom.xml" />
-          <param name="runnerArgs" value="-Dmaven.test.failure.ignore=true" />
           <param name="teamcity.step.mode" value="execute_if_success" />
           <param name="userSettingsSelection" value="settings.xml" />
         </parameters>
@@ -23,11 +22,10 @@
           <does-not-match name="teamcity.build.branch" value="^(master)$" />
         </conditions>
         <parameters>
-          <param name="goals" value="clean deploy" />
+          <param name="goals" value="clean test" />
           <param name="localRepoScope" value="agent" />
           <param name="maven.path" value="%teamcity.tool.maven.DEFAULT%" />
           <param name="pomLocation" value="pom.xml" />
-          <param name="runnerArgs" value="-Dmaven.test.failure.ignore=true" />
           <param name="teamcity.step.mode" value="execute_if_success" />
           <param name="userSettingsSelection" value="settings.xml" />
         </parameters>
@@ -46,4 +44,3 @@
     </build-triggers>
   </settings>
 </build-type>
-
