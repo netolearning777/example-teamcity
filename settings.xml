@@ -125,7 +125,7 @@ under the License.
     <server>
       <id>nexus</id>
       <username>admin</username>
-      <password>admin123</password>
+      <password>xxxx</password>
     </server>
     <!-- Another sample, using keys to authenticate.
     <server>
