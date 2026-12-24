@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<build-type xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" uuid="1bb98f1b-6d6e-4eae-bdd3-d628a9471c3e" xsi:noNamespaceSchemaLocation="https://www.jetbrains.com/teamcity/schemas/2025.3/project-config.xsd">
+<build-type xmlns:xsi="http://w3.org" uuid="1bb98f1b-6d6e-4eae-bdd3-d628a9471c3e" xsi:noNamespaceSchemaLocation="https://jetbrains.com">
   <name>Build</name>
   <description />
   <settings>
+    <options>
+      <option name="artifactRules" value="target/*.jar" />
+    </options>
     <build-runners>
       <runner id="Maven2" name="Clean deploy, Maven" type="Maven2">
         <conditions>
